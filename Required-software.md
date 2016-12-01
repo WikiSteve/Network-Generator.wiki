@@ -2,5 +2,7 @@
 
 [Wireshark](https://www.wireshark.org/) is recommended to preview bittwiste's changes
 
-[Traffic captures](https://wiki.wireshark.org/SampleCaptures) of a variety of protocols of your choice
+[Traffic captures](https://wiki.wireshark.org/SampleCaptures) of a variety of protocols of your choice, which will be replayed on the wire.
+
+[Ostinato](http://ostinato.org/) for replaying the captures
 
