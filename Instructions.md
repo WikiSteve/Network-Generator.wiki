@@ -13,6 +13,8 @@ Visiting Wireshark's page they provide an ample supply of [traffic captures](htt
 
 Many captures can be merged into one capture to create your own packet soup. Optionally you may use my prepared [packet soup](https://github.com/WikiSteve/Network-Generator/blob/master/captures/_WikiSteve_packet_soup.pcap) that I've created
 
+### Step 2
+The program of choice to modify the L2/L3 destination information is [Bit-Twist's](http://bittwist.sourceforge.net/index.html) bittwiste which is a pcap capture file editor. 
 
 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
