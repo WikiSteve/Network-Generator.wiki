@@ -2,12 +2,14 @@ These are instructions on how to use [Ostinato](http://Ostinato.org) to generate
 
 The high level steps we'll be taking
 
-1) collect a sample of packets that interests you
+1) collect sample(s) of packets that interests you
 
 2) modify layer 2 & 3 destination addresses
 
 3) use a program to replay the modified sample (many exist beyond the Ostinato we'll demo) 
 
+### Step 1 
+Visiting Wireshark's page they provide an ample supply of 
 
 
 
