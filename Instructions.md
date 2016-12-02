@@ -38,4 +38,4 @@ There are two methods Ostinato can be ran. The client and server may be ran on t
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
 
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page1.png)
-![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page1.png)
+![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page2.png)
