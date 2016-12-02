@@ -33,7 +33,6 @@ Confirm changes
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/after_packet_change.png)
 
 ### Step 3
-
-
+There are two methods Ostinato can be ran. The client and server may be ran on the same machine or be segmented into hosts acting as drones.  When the management GUI is loaded a local server is started drone.exe.
 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
