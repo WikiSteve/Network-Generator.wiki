@@ -11,7 +11,7 @@ The high level steps we'll be taking
 ### Step 1 
 Visiting Wireshark's page they provide an ample supply of [traffic captures](https://wiki.wireshark.org/SampleCaptures)
 
-Many captures can be merged into one capture to create your own packet soup. Optionally you may use my [prepared packet](https://github.com/WikiSteve/Network-Generator/blob/master/captures/_WikiSteve_packet_soup.pcap) soup that I've created
+Many captures can be merged into one capture to create your own packet soup. Optionally you may use my prepared [packet soup](https://github.com/WikiSteve/Network-Generator/blob/master/captures/_WikiSteve_packet_soup.pcap) that I've created
 
 
 
