@@ -29,5 +29,11 @@ The files should come with the following default destination information
 Changing MAC to the vlan's MAC and a random destination IP
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/converting_script.png)
 
+Confirm changes
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/after_packet_change.png)
+
+### Step 3
+
+
 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
