@@ -16,5 +16,18 @@ Many captures can be merged into one capture to create your own packet soup. Opt
 ### Step 2
 The program of choice to modify the L2/L3 destination information is [Bit-Twist's](http://bittwist.sourceforge.net/index.html) bittwiste which is a pcap capture file editor. 
 
+Syntax
+bittwiste -I BITTORRENT.pcap -O newMacBITTORRENT.pcap  -T ip -d IP_ADDR
+
+bittwiste -I newMacBITTORRENT.pcap -O newIPBITTORRENT.pcap  -T eth -d MAC_ADDR
+
+I've also written a [short bash script](https://github.com/WikiSteve/Network-Generator/blob/master/converting.sh) that will use the above syntax to modify all cap and pcap files in the current directory. 
+
+The files should come with the following default destination information
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/before_packet_change.png)
+
+Changing MAC to the vlan's MAC and a random destination IP
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/converting_script.png)
+
 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
