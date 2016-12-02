@@ -1,2 +1,14 @@
-These are instructions on how to use [Ostinato](http://Ostinato.org) to generate random network traffic for testing.  
+These are instructions on how to use [Ostinato](http://Ostinato.org) to generate one-way random network traffic for testing.  
 
+The high level steps we'll be taking
+
+1) collect a sample of packets that interests you
+
+2) modify layer 2 & 3 destination addresses
+
+3) use a program to replay the modified sample (many exist beyond the Ostinato we'll demo) 
+
+
+
+
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
