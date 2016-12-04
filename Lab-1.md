@@ -2,7 +2,7 @@
 
 GNS3 [lab 1 file](https://github.com/WikiSteve/Network-Generator/blob/master/labs/lab1.zip)
 
-
+Will complete this page before Monday.
 
 WAN
 192.168.0.0/24
