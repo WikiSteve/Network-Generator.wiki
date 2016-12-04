@@ -46,7 +46,8 @@ Add stream
 Uncheck intelligent import. 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/add_stream_uncheck_intelligent_import.png)
 
-Scroll to the bottom and change goto from next to goto first, this causes the stream to loop rather than end after one iteration.  Optionally: On the avg bps set your desired speed, in this case we've gone Tim Allen style and set the speed to max which is 0.
+Scroll to the bottom and change goto from next to goto first, this causes the stream to loop rather than end after one iteration. Click apply, if using a drone wait till the [following text](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/loading_drone.mp4) stops.
+Optionally: On the avg bps set your desired speed, in this case we've gone Tim Allen style and set the speed to max which is 0. 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/stream_change_goto_and_speed.png)
 
 Highlight the desired port and click play.  In the screenshot we've selected port group 1, port 0.
