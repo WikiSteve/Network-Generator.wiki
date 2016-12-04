@@ -53,6 +53,6 @@ Highlight the desired port and click play.  In the screenshot we've selected por
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/highlight_port_select_start.png)
 
 
-
+Output from NBAR.
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page1.png)
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page2.png)
