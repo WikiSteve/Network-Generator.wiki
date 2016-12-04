@@ -46,6 +46,9 @@ Add stream
 Uncheck intelligent import. 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/add_stream_uncheck_intelligent_import.png)
 
+Scroll to the bottom and change goto from next to goto first, this causes the stream to loop rather than end after one iteration.  Optionally: On the avg bps set your desired speed, in this case we've gone Tim Allen style and set the speed to max which is 0.
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/stream_change_goto_and_speed.png)
+
 
 
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page1.png)
