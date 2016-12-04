@@ -4,6 +4,10 @@ GNS3 [lab 1 file](https://github.com/WikiSteve/Network-Generator/blob/master/lab
 
 Will complete this page before Monday.
 
+Marking ToS in a ping packet
+
+http://robert.penz.name/654/howto-to-quick-test-a-dscp-based-qos-system/
+
 WAN
 192.168.0.0/24
 
