@@ -37,5 +37,16 @@ There are two methods Ostinato can be ran. The client and server may be ran on t
 
 ![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/ostinato_file_list_win32.png)
 
+Add port group, which really is the drone. By default if all dependencies are met for the drone it will automatically connect to 127.0.0.1.
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/add_port_group.png)
+
+Add stream
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/add_stream.png)
+
+Uncheck intelligent import. 
+![](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/add_stream_uncheck_intelligent_import.png)
+
+
+
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page1.png)
 ![NBAR's deep packet inspection output](https://github.com/WikiSteve/Network-Generator/blob/master/screenshots/nbar_page2.png)
