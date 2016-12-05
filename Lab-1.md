@@ -11,7 +11,7 @@ After attaching fa0/1 to an interface on your machine a static route is needed t
 	#assign ip to bring it up
 	ifconfig tap0 192.168.2.2/24
 
-	# add route to R2’s loopback
+	#add route to R2’s loopback
 	ip route add 192.168.20.0/24 via 192.168.2.1 dev tap0
 
 The windows process is something similar, create a loopback device and a set a static route which is something like route add something something.  
