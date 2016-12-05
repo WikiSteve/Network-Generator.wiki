@@ -16,7 +16,7 @@ After attaching fa0/1 to an interface on your machine a static route is needed t
 
 The windows process is something similar, create a loopback device and a set a static route which is something like route add something something.  
 
-In the lab I am pinging from R1 to R2's loopback at 192.168.20.1 while running Ostinato. Before enabling qos all pings were failing. To reproduce this lab with using ping the in bottom interface fa0/1 going to the host PC cannot be marking packets.    
+In the lab I am pinging from R1 to R2's loopback at 192.168.20.1 while running Ostinato. Before enabling qos all pings were failing. To reproduce this lab with using ping the bottom interface fa0/1 going to the host PC cannot be marking packets.    
 
 Setting the ToS bits in a ping packet
 
